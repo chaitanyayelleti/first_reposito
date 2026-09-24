@@ -1,2 +1,3 @@
 # first_reposito
-my first rerpository
+my first repository.
+by chaitanya
